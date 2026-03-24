@@ -1,0 +1,19 @@
+{
+    "name": "test",
+    "private": true,
+    "description": "A minimal reproduction a I/O error turborepo bug",
+    "engines": {
+        "node": ">=22"
+    },
+    "packageManager": "npm@10.9.4",
+    "scripts": {
+        "dev": "turbo run dev"
+    },
+    "dependencies": {
+        "turbo": "^2.8.21-canary.9"
+    },
+      "workspaces": [
+        "apps/*",
+        "packages/*"
+    ]
+}
